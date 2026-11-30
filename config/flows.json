@@ -3,6 +3,7 @@
     {
       "name": "list filters",
       "routes": [
+        "GET /admin/v1/journeys",
         "POST /admin/entries",
         "POST /admin/v1/journeys"
       ],
