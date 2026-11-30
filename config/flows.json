@@ -1,0 +1,19 @@
+{
+  "flows": [
+    {
+      "name": "list filters",
+      "routes": [
+        "POST /admin/entries",
+        "POST /admin/v1/journeys"
+      ],
+      "tests": ["TestAdminAPI_ListFilters"]
+    },
+    {
+      "name": "preview links",
+      "routes": [
+        "GET /admin/journeys/{id}/preview"
+      ],
+      "tests": ["TestAdmin_PreviewLinks"]
+    }
+  ]
+}
