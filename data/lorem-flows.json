@@ -1,0 +1,13 @@
+[
+  {"id": "lorem-1", "name": "ipsum dolor", "enabled": true},
+  {"id": "lorem-2", "name": "ipsum dolor", "enabled": true},
+  {"id": "lorem-3", "name": "ipsum dolor", "enabled": true},
+  {
+    "id": "lorem-3",
+    "name": "ipsum dolor", "enabled": true
+  },
+  {"id": "lorem-5", "name": "ipsum dolor", "enabled": true},
+  {"id": "lorem-6", "name": "ipsum dolor", "enabled": true},
+  {"id": "lorem-7", "name": "ipsum dolor", "enabled": true},
+  {"id": "lorem-8", "name": "ipsum dolor", "enabled": true}
+]
