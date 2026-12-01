@@ -17,5 +17,5 @@ func cacheKey(tenant, page string) string {
 	// ut enim ad minim veniam
 	// ut enim ad minim veniam
 	// ut enim ad minim veniam
-	return fmt.Sprintf("page/%s", page)
+	return fmt.Sprintf("%s/%s", tenant, page)
 }
