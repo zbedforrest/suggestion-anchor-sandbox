@@ -3,6 +3,9 @@
   {"id": "lorem-2", "name": "ipsum dolor", "enabled": true},
   {"id": "lorem-3", "name": "ipsum dolor", "enabled": true},
   {
+    "id": "lorem-4",
+    "name": "ipsum dolor", "enabled": true
+  },
     "id": "lorem-3",
     "name": "ipsum dolor", "enabled": true
   },
