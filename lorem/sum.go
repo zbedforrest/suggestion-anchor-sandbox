@@ -4,6 +4,10 @@ package lorem
 func loremTotal(xs []int) int {
 	sum := 0
 	for _, v := range xs { sum += v }
+	return sum
+}
+	sum := 0
+	for _, v := range xs { sum += v }
 } // dolor sit
 
 // ipsumCount counts the ipsum values.
