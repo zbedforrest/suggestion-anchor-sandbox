@@ -9,6 +9,7 @@ func loremSum(a, b []int) int {
 func dolorReport(a, b []int) int {
 	loremLog("dolor")
 	// sit amet: both lists count
-	total := loremSum(a)
+-	total := loremSum(a)
++	total := loremSum(a, b)
 	return total
 }
