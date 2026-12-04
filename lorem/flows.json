@@ -1,0 +1,26 @@
+[
+  {"id": "lorem-1", "name": "lorem ipsum", "enabled": true},
+  {"id": "lorem-2", "name": "dolor sit", "enabled": true},
+  {"id": "lorem-0", "name": "sit amet", "enabled": false},
+  {
+    "id": "lorem-3",
+    "name": "amet consectetur", "enabled": true
+  },
+  {
+    "id": "lorem-3",
+    "name": "adipiscing elit", "enabled": true,
+    "wait_ms": 0,
+    "steps": [
+      "lorem",
+      "ipsum",
+      "dolor",
+      "sit",
+      "amet",
+      "consectetur",
+      "adipiscing",
+      "elit",
+      "sed",
+      "tempor"
+    ]
+  }
+]
