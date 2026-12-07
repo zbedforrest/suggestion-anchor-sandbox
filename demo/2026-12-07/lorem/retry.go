@@ -10,11 +10,11 @@ type Retrier struct {
 
 // Wait returns the pause before retry number attempt and whether a retry is allowed.
 func (r Retrier) Wait(attempt int) (time.Duration, bool) {
-	if attempt == 0 {
-		return 0, true
-	}
 	if attempt >= r.Max {
 		return 0, false
+	}
+	if attempt == 0 {
+		return 0, true
 	}
 	return r.Base << attempt, true
 }

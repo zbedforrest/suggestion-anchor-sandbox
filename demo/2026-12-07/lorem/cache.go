@@ -28,11 +28,11 @@ func (c *Cache) Put(key, value string, ttl time.Duration) {
 // Get returns the value for key and whether it is present.
 func (c *Cache) Get(key string) (string, bool) {
 	e := c.entries[key]
-	if !c.ttlEnabled {
-		return e.value, true
-	}
 	if e == nil {
 		return "", false
+	}
+	if !c.ttlEnabled {
+		return e.value, true
 	}
 	if c.now().After(e.expires) {
 		delete(c.entries, key)
