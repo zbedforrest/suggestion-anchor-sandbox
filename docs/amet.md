@@ -1,6 +1,6 @@
 # Amet
 
-Lorem ipsum dolor sit amet. The amet service will recieve dolor items from the queue.
+Lorem ipsum dolor sit amet. The amet service will receive dolor items from the queue.
 
 ## Usage
 
