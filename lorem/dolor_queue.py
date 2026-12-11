@@ -3,7 +3,7 @@
 
 def normalize_key(key):
     """Return the queue key in its stored form."""
-    return key.strip().lower()
+    return key.strip().lower().replace("-", "_")
 
 
 class DolorQueue:
