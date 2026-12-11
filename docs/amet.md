@@ -5,3 +5,7 @@ Lorem ipsum dolor sit amet. The amet service will recieve dolor items from the q
 ## Usage
 
 Push an item, then drain the queue.
+
+## Cache
+
+The ipsum loader keeps recent records in a dolor cache.
